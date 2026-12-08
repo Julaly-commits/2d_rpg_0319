@@ -1,4 +1,3 @@
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -18,7 +17,7 @@ public class Player : MonoBehaviour
 
     public static Player instance;
 
-    private void Awake()
+    void Awake()
     {
         instance = this;
     }
@@ -41,6 +40,6 @@ public class Player : MonoBehaviour
     private void Move()
     {
         moveValue = moveAction.ReadValue<Vector2>();
-        rb.linearVelocity = moveValue * moveValue;
+        rb.linearVelocity = moveValue * moveSpeed;
     }
 }
