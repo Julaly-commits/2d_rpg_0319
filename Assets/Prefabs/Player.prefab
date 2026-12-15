@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: -3657818931784564408}
   - component: {fileID: 3990143876413923340}
   - component: {fileID: 5753591396347817742}
+  - component: {fileID: 7178004690495143436}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -183,3 +184,25 @@ MonoBehaviour:
     m_Priority: 0
   moveValue: {x: 0, y: 0}
   moveSpeed: 7
+--- !u!95 &7178004690495143436
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6289643569694631359}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d73036f7ab8f09348b30274cfc1e124c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
