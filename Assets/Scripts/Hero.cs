@@ -21,7 +21,7 @@ public class Hero : MonoBehaviour
 
     [SerializeField]
     private int maxHP = 100;
-    public int MaxHP { get { return maxHP; } set { maxHP = value; } }
+    public int MaxHP { get { return maxHP; } }
 
     [SerializeField]
     private int curMP = 0;
@@ -29,15 +29,15 @@ public class Hero : MonoBehaviour
 
     [SerializeField]
     private int maxMP = 100;
-    public int MaxMP { get { return maxMP; } set { maxMP = value; } }
+    public int MaxMP { get { return maxMP; } }
 
     [SerializeField]
     private int strength = 1;
-    public int Stremgth { get { return strength; } set { strength = value; } }
+    public int Strength { get { return strength; } set { strength = value; } }
 
     [SerializeField]
     private int defence = 1;
-    public int Defance { get { return defence; } set { defence = value; } }
+    public int Defence { get { return defence; } set { defence = value; } }
 
     [SerializeField]
     private int wpnPwr;

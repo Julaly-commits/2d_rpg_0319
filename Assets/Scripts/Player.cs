@@ -18,11 +18,16 @@ public class Player : MonoBehaviour
     [SerializeField]
     private Animator anim;
 
+    [SerializeField]
+    private bool canMove;
+    public bool CanMove { get { return canMove; } set { canMove = value; } }
+
     public static Player instance;
 
     void Awake()
     {
         instance = this;
+        canMove = true;
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -44,6 +49,14 @@ public class Player : MonoBehaviour
 
     private void Move()
     {
+        if (!canMove)
+        {
+            rb.linearVelocity = Vector2.zero;
+            anim.SetFloat("MoveX", 0f);
+            anim.SetFloat("MoveY", 0f);
+            return;
+        }
+
         moveValue = moveAction.ReadValue<Vector2>();
         rb.linearVelocity = moveValue * moveSpeed;
 

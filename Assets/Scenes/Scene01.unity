@@ -4471,46 +4471,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &565476744 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7034057939133471700, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
-  m_PrefabInstance: {fileID: 63151403927387682}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &565476748
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 565476744}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2de710c1224cb344a8a9b1a0c6e18d63, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MapManager
-  player: {fileID: 0}
-  theMap: {fileID: 2013676301}
-  playerPrefab: {fileID: 6289643569694631359, guid: bdf3b49b9901b384cbadff127176378d, type: 3}
-  areaExits:
-  - {fileID: 1192074913914416828}
-  heroes:
-  - {fileID: 63151403927387685}
-  - {fileID: 63151403927387684}
-  - {fileID: 63151403927387683}
---- !u!114 &565476749
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 565476744}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9d57a361d2b0cb44096c74bc4cff459c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CameraControllor
-  cam: {fileID: 0}
-  target: {fileID: 0}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -12343,6 +12303,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2307552487387904897, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
+      propertyPath: theMap
+      value: 
+      objectReference: {fileID: 2013676301}
+    - target: {fileID: 2307552487387904897, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
+      propertyPath: areaExits.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2307552487387904897, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
+      propertyPath: 'areaExits.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1192074913914416826}
     - target: {fileID: 4095750457558295586, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -12398,47 +12370,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7034057939133471700, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 565476748}
-    - targetCorrespondingSourceObject: {fileID: 7034057939133471700, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 565476749}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
---- !u!114 &63151403927387683 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6329868415773414615, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
-  m_PrefabInstance: {fileID: 63151403927387682}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e6aec4802fad35748826435f46161f34, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hero
---- !u!114 &63151403927387684 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6706544858509244674, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
-  m_PrefabInstance: {fileID: 63151403927387682}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e6aec4802fad35748826435f46161f34, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hero
---- !u!114 &63151403927387685 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 593904710242749402, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
-  m_PrefabInstance: {fileID: 63151403927387682}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e6aec4802fad35748826435f46161f34, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hero
 --- !u!1001 &1192074913914416825
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12451,17 +12384,21 @@ PrefabInstance:
       propertyPath: m_LocalPosition.x
       value: -2
       objectReference: {fileID: 0}
+    - target: {fileID: 4390445450493010083, guid: d5ffea6fb41d95242984435fc814894e, type: 3}
+      propertyPath: newScene
+      value: Scene02
+      objectReference: {fileID: 0}
     - target: {fileID: 5471940964112779048, guid: d5ffea6fb41d95242984435fc814894e, type: 3}
       propertyPath: m_Name
       value: Exit
       objectReference: {fileID: 0}
     - target: {fileID: 9066878356543687926, guid: d5ffea6fb41d95242984435fc814894e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 11
+      value: 11.6
       objectReference: {fileID: 0}
     - target: {fileID: 9066878356543687926, guid: d5ffea6fb41d95242984435fc814894e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.6
+      value: 0.55
       objectReference: {fileID: 0}
     - target: {fileID: 9066878356543687926, guid: d5ffea6fb41d95242984435fc814894e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -12498,36 +12435,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5471940964112779048, guid: d5ffea6fb41d95242984435fc814894e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1192074913914416828}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d5ffea6fb41d95242984435fc814894e, type: 3}
---- !u!1 &1192074913914416826 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5471940964112779048, guid: d5ffea6fb41d95242984435fc814894e, type: 3}
-  m_PrefabInstance: {fileID: 1192074913914416825}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1192074913914416827 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4835301840789832846, guid: d5ffea6fb41d95242984435fc814894e, type: 3}
-  m_PrefabInstance: {fileID: 1192074913914416825}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1192074913914416828
+--- !u!114 &1192074913914416826 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 4390445450493010083, guid: d5ffea6fb41d95242984435fc814894e, type: 3}
+  m_PrefabInstance: {fileID: 1192074913914416825}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1192074913914416826}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fed6080ae92dd0e4784a95e676fb1a8b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AreaExit
-  spawnPoint: {fileID: 1192074913914416827}
-  newScene: Scene02
-  enterPointId: 0
 --- !u!1001 &8697667250277207961
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12615,10 +12535,6 @@ PrefabInstance:
     - target: {fileID: 6687271957520742931, guid: 044f19ac4f7f39b4b90f54cbe28af906, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6889860068321400252, guid: 044f19ac4f7f39b4b90f54cbe28af906, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7395913775518788537, guid: 044f19ac4f7f39b4b90f54cbe28af906, type: 3}
       propertyPath: m_AnchorMax.y

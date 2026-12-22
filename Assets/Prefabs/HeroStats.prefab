@@ -343,7 +343,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Exp to next level ;
+  m_text: 'Exp to next level:'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f48bfaed984ed244986f96310009c89, type: 2}
   m_sharedMaterial: {fileID: 4665381236777950671, guid: 8f48bfaed984ed244986f96310009c89, type: 2}
@@ -590,7 +590,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.4117647, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -641,7 +641,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 5}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6548773561019980287
@@ -809,7 +809,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'HP : xx/xxx'
+  m_text: 'HP: xx/xxx'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f48bfaed984ed244986f96310009c89, type: 2}
   m_sharedMaterial: {fileID: 4665381236777950671, guid: 8f48bfaed984ed244986f96310009c89, type: 2}
@@ -946,7 +946,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'MP : xx/xxx'
+  m_text: 'MP: xx/xxx'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f48bfaed984ed244986f96310009c89, type: 2}
   m_sharedMaterial: {fileID: 4665381236777950671, guid: 8f48bfaed984ed244986f96310009c89, type: 2}
@@ -1083,7 +1083,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Lvl : xxx'
+  m_text: 'Lvl: xxx'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f48bfaed984ed244986f96310009c89, type: 2}
   m_sharedMaterial: {fileID: 4665381236777950671, guid: 8f48bfaed984ed244986f96310009c89, type: 2}

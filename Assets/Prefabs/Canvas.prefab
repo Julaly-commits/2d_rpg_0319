@@ -126,7 +126,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &7742813355804740553
 RectTransform:
   m_ObjectHideFlags: 0
@@ -370,7 +370,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &3624049334546113887
 RectTransform:
   m_ObjectHideFlags: 0
@@ -854,7 +854,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1849805915234351528, guid: ba1faae66270811478aadb78c1a9758b, type: 3}
       propertyPath: m_text
-      value: Item
+      value: Items
       objectReference: {fileID: 0}
     - target: {fileID: 1849805915234351528, guid: ba1faae66270811478aadb78c1a9758b, type: 3}
       propertyPath: m_fontColor.b

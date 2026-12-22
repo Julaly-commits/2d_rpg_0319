@@ -66,9 +66,9 @@ public class UIManager : MonoBehaviour
 
                 charImage[i].sprite = heroes[i].CharImage;
                 nameText[i].text = heroes[i].HeroName;
-                hpText[i].text = string.Format("MP : {0}/{1}", heroes[i].CurHP, heroes[i].MaxHP);
-                mpText[i].text = string.Format("HP : {0}/{1}", heroes[i].CurMP, heroes[i].MaxMP);
-                lvlText[i].text = string.Format("Lvl : {0}", heroes[i].Level);
+                hpText[i].text = string.Format("HP: {0}/{1}", heroes[i].CurHP, heroes[i].MaxHP);
+                mpText[i].text = string.Format("MP: {0}/{1}", heroes[i].CurMP, heroes[i].MaxMP);
+                lvlText[i].text = string.Format("Lvl: {0}", heroes[i].Level);
 
 
             }
@@ -84,7 +84,12 @@ public class UIManager : MonoBehaviour
     public void ToggleMainPanel(bool flag)
     {
         if (flag)
+        {
             UpdateHeroStatsPanel();
+            MapManager.instance.Player.CanMove = false;
+        }
+        else
+            MapManager.instance.Player.CanMove = true;
 
         mainPanel.SetActive(flag);
     }
