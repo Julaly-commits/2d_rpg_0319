@@ -4493,6 +4493,10 @@ MonoBehaviour:
   playerPrefab: {fileID: 6289643569694631359, guid: bdf3b49b9901b384cbadff127176378d, type: 3}
   areaExits:
   - {fileID: 1192074913914416828}
+  heroes:
+  - {fileID: 63151403927387685}
+  - {fileID: 63151403927387684}
+  - {fileID: 63151403927387683}
 --- !u!114 &565476749
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12323,6 +12327,39 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 565476749}
   m_SourcePrefab: {fileID: 100100000, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
+--- !u!114 &63151403927387683 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6329868415773414615, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
+  m_PrefabInstance: {fileID: 63151403927387682}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6aec4802fad35748826435f46161f34, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hero
+--- !u!114 &63151403927387684 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6706544858509244674, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
+  m_PrefabInstance: {fileID: 63151403927387682}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6aec4802fad35748826435f46161f34, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hero
+--- !u!114 &63151403927387685 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 593904710242749402, guid: 5ac9ef30729a2534da63c87d4eccdc7c, type: 3}
+  m_PrefabInstance: {fileID: 63151403927387682}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6aec4802fad35748826435f46161f34, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hero
 --- !u!1001 &1192074913914416825
 PrefabInstance:
   m_ObjectHideFlags: 0
