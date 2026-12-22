@@ -70,6 +70,7 @@ public class MapManager : MonoBehaviour
         player.transform.position = areaExits[id].SpawnPoint.transform.position;
         Settings.isWarping = false;
     }
-
+    
+    
 
 }
